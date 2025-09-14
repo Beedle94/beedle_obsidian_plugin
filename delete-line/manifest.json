@@ -1,0 +1,25 @@
+{
+	"id": "delete-line-plugin",
+	"name": "Delete Line Plugin",
+	"version": "1.0.1",
+	"minAppVersion": "0.15.0",
+	"description": "Delete blank lines within selection (with optional exclusion patterns).",
+	"author": "",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false,
+	"manifestVersion": 1,
+	"dependencies": {},
+	"hotkeys": [
+		{
+			"id": "delete-line-command",
+			"name": "Delete Line",
+			"default": [
+				{
+					"modifiers": ["Meta", "Shift"],
+					"key": "D"
+				}
+			]
+		}
+	]
+}

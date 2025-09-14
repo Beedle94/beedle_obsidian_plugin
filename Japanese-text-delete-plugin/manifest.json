@@ -1,0 +1,10 @@
+{
+	"id": "japanese-text-delete-plugin",
+	"name": "Japanese Text Delete",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Enables Japanese word deletion with Option+Delete instead of character-by-character deletion",
+	"author": "Beedle54",
+	"authorUrl": "https://github.com/Beedle54",
+	"isDesktopOnly": false
+}

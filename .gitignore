@@ -1,0 +1,26 @@
+.DS_Store
+node_modules/
+dist/
+build/
+out/
+.env
+.vscode/
+*.log
+npm-debug.log*
+package-lock.json
+# macOS
+.AppleDouble
+.LSOverride
+# Thumbnails
+._*
+# Icon must end with two \r
+Icon\r\n
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+# JetBrains
+.idea/
